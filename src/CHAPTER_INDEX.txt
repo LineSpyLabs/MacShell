@@ -1,0 +1,34 @@
+Source Mod : macshell.wh.cpp
+Total Lines: 101,023
+Split Time : 2026-12-18 22:04:59
+==============================================================================
+TIP: After a Windows Update breaks something, check _winupdate files first!
+==============================================================================
+
+  00_metadata_settings.hpp                        441 lines  (orig      1-441   )
+  01_includes_and_globals_winupdate.hpp         1,320 lines  (orig    442-1761  ) [WIN-UPDATE: XAML]
+  02_config_store_settings_ini_one.hpp          2,980 lines  (orig   1762-4741  )
+  03_sizes_winupdate.hpp                        1,409 lines  (orig   4742-6150  ) [WIN-UPDATE: XAML]
+  04_finder_start_and_trash_winupdate.hpp       1,236 lines  (orig   6151-7386  ) [WIN-UPDATE: XAML]
+  05_plate_winupdate.hpp                        1,362 lines  (orig   7387-8748  ) [WIN-UPDATE: XAML]
+  06_squircle_tiles.hpp                         1,230 lines  (orig   8749-9978  )
+  07_settling_winupdate.hpp                     1,234 lines  (orig   9979-11212 ) [WIN-UPDATE: XAML]
+  08_watching_it_winupdate.hpp                  1,552 lines  (orig  11213-12764 ) [WIN-UPDATE: XAML]
+  09_live_dock_mini_widget_tiles_winupdate.hpp  1,562 lines  (orig  12765-14326 ) [WIN-UPDATE: XAML]
+  10_running_indicators_winupdate.hpp           1,654 lines  (orig  14327-15980 ) [WIN-UPDATE: XAML]
+  11_magnification_winupdate.hpp                2,073 lines  (orig  15981-18053 ) [WIN-UPDATE: XAML]
+  12_auto_hide_winupdate.hpp                    1,441 lines  (orig  18054-19494 ) [WIN-UPDATE: XAML]
+  13_device_and_captures.hpp                    1,242 lines  (orig  19495-20736 )
+  14_frame_loop_winupdate.hpp                   1,385 lines  (orig  20737-22121 ) [WIN-UPDATE: XAML]
+  15_polling_hot_corners_and_auto_winupdate.hpp  1,481 lines  (orig  22122-23602 ) [WIN-UPDATE: XAML]
+  16_adding_and_removing_winupdate.hpp          1,207 lines  (orig  23603-24809 ) [WIN-UPDATE: Hooks,XAML]
+  17_the_system_tray_on_the_winupdate.hpp       1,221 lines  (orig  24810-26030 ) [WIN-UPDATE: Hooks,XAML]
+  18_alt_tab_task_view_frosted_winupdate.hpp    5,350 lines  (orig  26031-31380 ) [WIN-UPDATE: Hooks,XAML,ShellDLL]
+  19_shell_experience_host_jump_list_winupdate.hpp  1,253 lines  (orig  31381-32633 ) [WIN-UPDATE: Hooks,XAML,ShellDLL]
+  20_macos_ios_volume_brightness_virtual.hpp    5,262 lines  (orig  32634-37895 )
+  21_macos_window_minimize_restore_open_winupdate.hpp 13,561 lines  (orig  37896-51456 ) [WIN-UPDATE: Hooks]
+  22_custom_searchable_dock_settings_wind.hpp   6,074 lines  (orig  51457-57530 )
+  23_custom_searchable_dock_settings_wind.hpp   3,550 lines  (orig  57531-61080 )
+  24_custom_searchable_dock_settings_wind.hpp  38,649 lines  (orig  61081-99729 )
+  25_classic_win32_32768_popup_menu_winupdate.hpp  1,095 lines  (orig  99730-100824) [WIN-UPDATE: Hooks,ShellDLL]
+  26_mod_lifecycle.cpp                            199 lines  (orig 100825-101023) [WIN-UPDATE: Hooks]
