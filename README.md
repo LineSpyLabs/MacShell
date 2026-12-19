@@ -2,7 +2,7 @@ MacShell
 
 A complete macOS-inspired desktop shell for Windows 11, built as a single Windhawk mod.
 
-An expanded fork of Zach Vaughn's MacOS Style Dock for Windows 11. MacShell transforms the native Windows 11 taskbar into a frosted or GPU Liquid Glass dock while adding unlimited Folder Stacks & Live Widgets, Tahoe Spotlight, Multi-Select Clipboard Drag-and-Drop, a Multi-AI Siri Orb, Region Snip & OCR, an animated Volume / Brightness / Virtual Desktop HUD, Win32 #32768 Menu Glass, custom Alt+Tab selection borders, macOS window animations, Dual Light/Dark Icon Packs, and a built-in searchable Settings window.
+An expanded fork of Zach Vaughn's MacOS Style Dock for Windows 11, MacShell transforms the native Windows 11 taskbar into a frosted or GPU Liquid Glass dock while adding unlimited Folder Stacks & Live Widgets, Tahoe Spotlight, Multi-Select Clipboard Drag-and-Drop, a Multi-AI Siri Orb, Region Snip & OCR, an animated Volume / Brightness / Virtual Desktop HUD, Win32 #32768 Menu Glass, custom Alt+Tab selection borders, macOS window animations, Dual Light/Dark Icon Packs, and a built-in searchable Settings window.
 
 MacShell restyles the real Windows 11 taskbar rather than replacing it, so pinned apps, right-click menus, drag-and-drop, and app reordering continue working natively. You can also toggle Enable Dock off anytime to keep the standard Windows taskbar while still using Spotlight, Siri AI, Region Snip, the Volume/Brightness HUD, Win32 Menu Glass, and window animations.
 
@@ -436,7 +436,7 @@ python dock_tool.py locate 64210
 
 Icon Assets, Credits & License
 
-Recommended macOS Icon Sources:
+Recommended macOS Icon Sources
 
 MacOS-Icons Pack — File Explorer & Recycle Bin icons
 
@@ -444,7 +444,10 @@ macOSicons — Free community .icns and .png app icons
 
 macOS Icon Gallery — macOS App Store icon designs
 
-Credits:
+Credits
+
 Created by LineSpy (LineSpyLabs) as an expanded fork of Zach Vaughn's MacOS Style Dock. Taskbar height, icon dragging, menu placement, auto-hide, thumbnail preview, hybrid dot, Task View, squircle geometry, and Liquid Glass inspirations come from m417z, notdominicc, Asteski, PaintCode, and DreY85 / ALTaleX. Window genie/open/close animations are adapted from Abdullah Masood, Potassiumuncher, MrCrustyToast, and ReDrag. The Tahoe Spotlight & Launchpad workflow and Everything IPC integration are inspired by Thiago Silva's Siri Plus Launchpad.
+
+License
 
 Licensed under the GNU General Public License v3.0 (GPL-3.0).
